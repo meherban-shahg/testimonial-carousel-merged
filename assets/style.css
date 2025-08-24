@@ -1,0 +1,120 @@
+/* Merged Carousel UI - Google-like cards */
+.tcm-card {
+  display: flex;
+}
+
+.tcm-card-inner {
+  padding: 20px;
+  text-align: center;
+  width: 100%;
+}
+
+.tcm-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.tcm-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  object-fit: cover;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, .08);
+}
+
+.tcm-name-rating {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.tcm-name {
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.tcm-star {
+  color: #f39c12;
+  font-size: 14px;
+  line-height: 1;
+}
+
+.tcm-score {
+  line-height: 1;
+}
+
+.tcm-quote {
+  font-size: 12px;
+  line-height: 1.6;
+  margin: 10px 0 14px;
+  color: #333;
+  font-style: italic;
+}
+
+.tcm-images {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.tcm-images img {
+  width: 90px;
+  height: 90px;
+  border-radius: 16px;
+  object-fit: cover;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, .08);
+}
+
+.tcm-swiper {
+  padding: 10px 6px 20px;
+}
+
+
+.tcm-inline-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 999px;
+  padding: 4px 10px 4px 6px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+  font-family: sans-serif;
+  max-width: fit-content;
+}
+
+.tcm-avatar {
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  object-fit: cover;
+}
+
+.tcm-name {
+  font-weight: 600;
+  font-size: 14px;
+  color: #333;
+}
+
+.tcm-rating-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  background: transparent;
+  padding: 0;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.tcm-star {
+  color: #f39c12;
+  font-size: 13px;
+}
+
+.tcm-score {
+  color: #333;
+  line-height: 1;
+}
